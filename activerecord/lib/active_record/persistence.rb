@@ -713,7 +713,7 @@ module ActiveRecord
         names = Array.wrap(names)
         options = names.extract_options!
         time = options[:time] || current_time_from_proper_timezone
-        touch_updates = self.class.touch_attributes_with_time(*names, **options.merge(time: time))
+        touch_updates = self.class.touch_attributes_with_time(*names, **options, time: time)
 
         unless touch_updates.empty?
           counters = { attribute => change, touch: [*names, options.merge(time: time)] }
