@@ -227,6 +227,12 @@
 
     *Tobias Egli*
 
+*   Fix `has_many :through` copying array `where` values from the through scope into new join records.
+
+    Fixes #50645.
+
+    *Bindles*
+
 *   Fix the first query after a column is added or removed raising with `mysql2`
     prepared statements.
 
