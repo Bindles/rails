@@ -44,6 +44,13 @@
 
     *Tobias Egli*
 
+*   Update `updated_at` in memory when `increment!` runs with `touch: true`.
+
+    Fixes #44479.
+
+    *Bindles*
+>>>>>>> dbd0c2c613 (Add CHANGELOG entry)
+
 *   Fix the first query after a column is added or removed raising with `mysql2`
     prepared statements.
 
