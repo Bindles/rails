@@ -49,7 +49,6 @@
     Fixes #46684.
 
     *Bindles*
->>>>>>> 5df57614ad (Add CHANGELOG entry)
 
 *   Fix the first query after a column is added or removed raising with `mysql2`
     prepared statements.
